@@ -1,0 +1,16 @@
+body{
+    background: linear-gradient(to right, orange, pink, tomato,purple,skyblue);
+
+}
+
+.post{
+    flex :1;
+    height : 100%;
+    border: 4px thistle dashed;
+    border-radius: 10%;
+    transition: all .3s linear;
+}
+
+.post:hover{
+    transform: rotateY(90deg);
+}
